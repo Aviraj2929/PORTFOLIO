@@ -37,8 +37,8 @@ const OverlayMenu = ({ menuOpen, setMenuOpen }) => {
           Projects
         </a>
 
-        <a href="#experience" onClick={() => setMenuOpen(false)} className="hover:text-blue-400 transition">
-          Experience
+        <a href="#achievements" onClick={() => setMenuOpen(false)} className="hover:text-blue-400 transition">
+          Achievements
         </a>
 
         {/* CONTACT SCROLL — NOT A NEW PAGE */}
