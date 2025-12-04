@@ -38,7 +38,7 @@ const About = () => {
       />
 
       {/* MAIN HEADING */}
-      <h1 className="text-6xl font-extrabold text-blue-400 z-20 mb-12 tracking-wide">
+      <h1 className="text-6xl  font-extrabold text-blue-400 z-20 mb-12 tracking-wide">
         About Me
       </h1>
 

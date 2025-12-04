@@ -17,7 +17,7 @@ const Skills = () => {
       className="relative w-full min-h-screen bg-black text-white px-16 py-20 overflow-hidden"
     >
       {/* MAIN HEADING */}
-      <h1 className="text-6xl font-extrabold text-center text-blue-400 mb-16 tracking-wide z-20 relative">
+      <h1 className="text-6xl  top-10 font-extrabold text-center text-blue-400 mb-16 tracking-wide z-20 relative">
         Skills
       </h1>
 
