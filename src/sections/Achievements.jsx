@@ -5,57 +5,65 @@ const Achievements = () => {
   return (
     <div
       id="achievements"
-      className="relative w-full min-h-screen bg-black text-white overflow-hidden px-16 py-20"
+      className="relative w-full min-h-screen bg-black text-white overflow-hidden px-6 sm:px-10 md:px-16 py-16"
     >
       {/* MAIN HEADING */}
-      <h1 className="text-6xl  top-10 font-extrabold text-center text-blue-400 mb-16 tracking-wide z-20 relative">
+      <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-center text-blue-400 mb-12 tracking-wide z-20 relative">
         Achievements
       </h1>
 
-      {/* GLOWING ORBS */}
-      <div className="absolute top-[-200px] left-[-200px] w-[450px] h-[450px] bg-blue-500 opacity-30 blur-[150px] rounded-full animate-pulseGlow"></div>
-      <div className="absolute bottom-[-200px] right-[-200px] w-[450px] h-[450px] bg-blue-700 opacity-30 blur-[150px] rounded-full animate-pulseGlow"></div>
-      <div className="absolute top-[40%] right-[30%] w-[300px] h-[300px] bg-blue-300 opacity-20 blur-[120px] rounded-full animate-pulseGlow"></div>
+      {/* ORBS */}
+      <div className="absolute top-[-150px] left-[-150px] w-[250px] h-[250px] sm:w-[350px] sm:h-[350px] bg-blue-500 opacity-30 blur-[120px] rounded-full animate-pulseGlow"></div>
+      <div className="absolute bottom-[-150px] right-[-150px] w-[250px] h-[250px] sm:w-[350px] sm:h-[350px] bg-blue-700 opacity-30 blur-[120px] rounded-full animate-pulseGlow"></div>
+      <div className="absolute top-[45%] right-[25%] w-[180px] h-[180px] sm:w-[250px] sm:h-[250px] bg-blue-300 opacity-20 blur-[100px] rounded-full animate-pulseGlow"></div>
 
       {/* ACHIEVEMENTS LIST */}
-      <div className="relative z-20 max-w-3xl mx-auto space-y-10 text-xl">
+      <div className="relative z-20 max-w-2xl mx-auto space-y-4">
 
         {/* ICPC */}
-        <div className="bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-blue-500/30">
-          <h2 className="text-3xl font-semibold text-blue-300 mb-2">ACM ICPC Regionalist '25</h2>
-          <p className="text-gray-300">
-            Qualified for the prestigious ICPC Regionals demonstrating strong problem-solving and teamwork skills.
+        <div className="bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.02] transition">
+          <h2 className="text-base sm:text-lg font-bold text-gray-300 mb-1">
+            ACM ICPC Regionalist '25
+          </h2>
+          <p className="text-gray-300 text-sm sm:text-base">
+            Qualified for ICPC Regionals showing strong teamwork & problem-solving skills.
           </p>
         </div>
 
         {/* LEETCODE */}
         <a
-          href="https://leetcode.com/YOUR_LEETCODE_USERNAME"
+          href="https://leetcode.com/u/AvirajSingh29/"
           target="_blank"
           rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-blue-500/30 hover:scale-[1.02] transition cursor-pointer"
+          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
         >
-          <div className="flex items-center space-x-4">
-            <SiLeetcode className="text-yellow-400 text-4xl" />
+          <div className="flex items-center gap-3">
+            <SiLeetcode className="text-yellow-400 text-xl sm:text-2xl" />
             <div>
-              <h2 className="text-2xl font-semibold text-white">500+ Problems Solved on LeetCode</h2>
-              <p className="text-gray-300 text-lg">Consistent practice in algorithms and data structures.</p>
+              <h2 className="text-lg sm:text-xl font-semibold text-white">
+                465+ Problems Solved on LeetCode
+              </h2>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Strong foundation in DSA & algorithms.
+              </p>
             </div>
           </div>
         </a>
 
         {/* CODEFORCES */}
         <a
-          href="https://codeforces.com/profile/YOUR_CF_USERNAME"
+          href="https://codeforces.com/profile/Aviraj29"
           target="_blank"
           rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-blue-500/30 hover:scale-[1.02] transition cursor-pointer"
+          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
         >
-          <div className="flex items-center space-x-4">
-            <SiCodeforces className="text-blue-300 text-4xl" />
+          <div className="flex items-center gap-3">
+            <SiCodeforces className="text-blue-300 text-xl sm:text-2xl" />
             <div>
-              <h2 className="text-2xl font-semibold text-white">Pupil on Codeforces</h2>
-              <p className="text-gray-300 text-lg">Active participant in contests with improving rank.</p>
+              <h2 className="text-lg sm:text-xl font-semibold text-white">Pupil on Codeforces</h2>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Actively improving competitive programming skills.
+              </p>
             </div>
           </div>
         </a>
@@ -65,16 +73,19 @@ const Achievements = () => {
           href="https://www.codechef.com/users/YOUR_CC_USERNAME"
           target="_blank"
           rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-6 rounded-xl border border-blue-500/30 hover:scale-[1.02] transition cursor-pointer"
+          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
         >
-          <div className="flex items-center space-x-4">
-            <SiCodechef className="text-brown-500 text-4xl" />
+          <div className="flex items-center gap-3">
+            <SiCodechef className="text-[#b5895a] text-xl sm:text-2xl" />
             <div>
-              <h2 className="text-2xl font-semibold text-white">3★ Coder on CodeChef</h2>
-              <p className="text-gray-300 text-lg">Strong problem-solving foundation and contest performance.</p>
+              <h2 className="text-lg sm:text-xl font-semibold text-white">3★ Coder on CodeChef</h2>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Good consistency and problem-solving performance.
+              </p>
             </div>
           </div>
         </a>
+
       </div>
 
       {/* Glow Animation */}
@@ -84,7 +95,6 @@ const Achievements = () => {
           50% { opacity: 0.55; }
           100% { opacity: 0.3; }
         }
-
         .animate-pulseGlow {
           animation: pulseGlow 4s ease-in-out infinite;
         }

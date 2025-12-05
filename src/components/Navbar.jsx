@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { FaBars } from "react-icons/fa";
 import OverlayMenu from "./OverlayMenu";
-import Logo from "../assets/Logo.png";
+import Logo from "../assets/Logo11.png";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -14,15 +14,11 @@ const Navbar = () => {
       <nav
         className="
           fixed top-0 left-0 w-full z-50
-          px-6 py-4 flex items-center justify-between
+          px-6 py-1 flex items-center justify-between
           bg-transparent backdrop-blur-md
         "
       >
-        {/* LEFT: Logo + Name */}
-        <div className="flex items-center gap-3">
-          <img src={Logo} alt="Logo" className="w-30 h-20 object-contain" />
-          <span className="text-xl font-semibold tracking-wide">AVIRAJ</span>
-        </div>
+       
 
         {/* MIDDLE: Hamburger */}
         <button

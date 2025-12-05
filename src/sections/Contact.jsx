@@ -5,7 +5,7 @@ const Contact = () => {
   return (
     <div
       id="contact"
-      className="relative w-full min-h-screen bg-black text-white overflow-hidden flex items-center justify-center px-16 py-20"
+      className="relative w-full min-h-screen bg-black text-white overflow-hidden flex items-center justify-center px-16 py-10"
     >
       {/* 🔵 TOP-LEFT ORB */}
       <div
@@ -28,57 +28,57 @@ const Contact = () => {
       />
 
       {/* MAIN CONTENT */}
-      <div className="relative z-20 grid grid-cols-1 md:grid-cols-2 gap-16 items-center w-full max-w-6xl">
+      <div className="relative z-20 grid grid-cols-1 md:grid-cols-2 gap-16 items-center w-full ">
 
         {/* LEFT SIDE — ASTRONAUT */}
         <div className="flex justify-center">
           <img
             src={astronaut}
             alt="Astronaut"
-            className="w-[350px] md:w-[420px] lg:w-[480px] rotate-[-8deg] floating-astro drop-shadow-[0_0_40px_rgba(59,130,246,0.6)]"
+            className="w-[300px]  rotate-[-8deg] floating-astro drop-shadow-[0_0_40px_rgba(59,130,246,0.6)]"
           />
         </div>
 
         {/* RIGHT SIDE — FORM */}
         <div>
-          <h1 className="text-5xl font-extrabold text-blue-300 mb-6">
+          <h1 className="text-5xl font-extrabold text-blue-300 mb-2">
             Let’s Work Together
           </h1>
 
-          <form className="space-y-6">
+          <form className="space-y-4">
 
             {/* EMAIL FIELD */}
             <div>
-              <label className="block text-lg font-semibold mb-2">Your Email</label>
+              <label className="block text-md font-semibold mb-2">Your Email</label>
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="w-full px-4 py-3 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition"
+                className="w-full px-3 py-2 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition"
               />
             </div>
 
             {/* NAME FIELD */}
             <div>
-              <label className="block text-lg font-semibold mb-2">Your Name</label>
+              <label className="block text-md font-semibold mb-2">Your Name</label>
               <input
                 type="text"
                 placeholder="Enter your name"
-                className="w-full px-4 py-3 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition"
+                className="w-full px-3 py-2 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition"
               />
             </div>
 
             {/* EXPLAIN IDEA */}
             <div>
-              <label className="block text-lg font-semibold mb-2">Explain Your Idea</label>
+              <label className="block text-md font-semibold mb-2">Explain Your Idea</label>
               <textarea
                 placeholder="Describe your project or idea..."
-                className="w-full h-40 px-4 py-3 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition resize-none"
+                className="w-full h-30 px-3 py-2 bg-white/10 border border-blue-500/30 rounded-lg outline-none focus:border-blue-400 transition resize-none"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              className="px-8 py-3 bg-blue-600 rounded-lg text-lg font-semibold hover:bg-blue-700 transition"
+              className="px-5 py-2 bg-blue-600 rounded-lg text-lg font-semibold hover:bg-blue-700 transition"
             >
               Send Message
             </button>
