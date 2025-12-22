@@ -79,7 +79,7 @@ const Home = () => {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="/resumee.pdf"
               target="_blank"
               className="px-4 py-2 border border-blue-400 rounded-md text-sm font-bold hover:bg-blue-600/20 transition"
             >
