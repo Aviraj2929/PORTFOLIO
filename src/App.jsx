@@ -1,7 +1,7 @@
 import "./App.css";
 
 import Navbar from "./components/Navbar";
-
+import Projects from "./sections/Projects";
 import Home from "./sections/Home";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
@@ -22,7 +22,7 @@ function App() {
 
       <About id="about" />
       <Skills id="skills" />
-    
+    <Projects id="projects"/>
       <Achievements id="achievements" />
      
       <Contact id="contact" />
