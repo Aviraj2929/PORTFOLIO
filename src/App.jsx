@@ -1,7 +1,7 @@
 import "./App.css";
 
 import Navbar from "./components/Navbar";
-import { Analytics } from "@vercel/analytics/next"
+
 import Home from "./sections/Home";
 import About from "./sections/About";
 import Skills from "./sections/Skills";

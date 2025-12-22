@@ -1,5 +1,5 @@
 import React from "react";
-import profile from "../assets/me.png";
+import profile from "../assets/meee.png";
 
 const About = () => {
   return (
