@@ -1,5 +1,39 @@
 import React from "react";
 import { SiLeetcode, SiCodeforces, SiCodechef } from "react-icons/si";
+import { FaTrophy } from "react-icons/fa";
+
+const achievements = [
+  {
+    icon: <FaTrophy className="text-yellow-400 text-xl sm:text-2xl" />,
+    title: "ACM ICPC Regionalist 2025",
+    subtitle: "AIR 129 at Amritapuri Onsite Regionals",
+    link: null,
+  },
+  {
+    icon: <SiCodeforces className="text-blue-300 text-xl sm:text-2xl" />,
+    title: "Codeforces Expert — Max Rating 1628",
+    subtitle: "1600+ problems solved. Global Rank 565 in Codeforces Round 1103.",
+    link: "https://codeforces.com/profile/Aviraj29",
+  },
+  {
+    icon: <SiLeetcode className="text-yellow-400 text-xl sm:text-2xl" />,
+    title: "LeetCode Knight — Max Rating 1957",
+    subtitle: "465+ problems solved. Strong foundation in DSA & algorithms.",
+    link: "https://leetcode.com/u/AvirajSingh29/",
+  },
+  {
+    icon: <SiCodechef className="text-[#b5895a] text-xl sm:text-2xl" />,
+    title: "CodeChef 4-Star — Peak Rating 1821",
+    subtitle: "Global Ranks 331, 400, 389 in Starters contests.",
+    link: "https://www.codechef.com/users/aviraj2906",
+  },
+  {
+icon: <FaTrophy className="text-white text-xl sm:text-2xl" />,
+    title: "AtCoder Green Coder — Max Rating 1165",
+    subtitle: "Consistent performance across AtCoder contests.",
+    link: "https://atcoder.jp/users/Aviraj29",
+  },
+];
 
 const Achievements = () => {
   return (
@@ -19,73 +53,46 @@ const Achievements = () => {
 
       {/* ACHIEVEMENTS LIST */}
       <div className="relative z-20 max-w-2xl mx-auto space-y-4">
-
-        {/* ICPC */}
-        <div className="bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.02] transition">
-          <h2 className="text-base sm:text-lg font-bold text-gray-300 mb-1">
-            ACM ICPC Regionalist '25
-          </h2>
-          <p className="text-gray-300 text-sm sm:text-base">
-            Qualified for ICPC Regionals showing strong teamwork & problem-solving skills.
-          </p>
-        </div>
-
-        {/* LEETCODE */}
-        <a
-          href="https://leetcode.com/u/AvirajSingh29/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
-        >
-          <div className="flex items-center gap-3">
-            <SiLeetcode className="text-yellow-400 text-xl sm:text-2xl" />
-            <div>
-              <h2 className="text-lg sm:text-xl font-semibold text-white">
-                465+ Problems Solved on LeetCode
-              </h2>
-              <p className="text-gray-300 text-sm sm:text-base">
-                Strong foundation in DSA & algorithms.
-              </p>
+        {achievements.map((item, index) =>
+          item.link ? (
+            <a
+              key={index}
+              href={item.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.02] transition"
+            >
+              <div className="flex items-center gap-3">
+                {item.icon}
+                <div>
+                  <h2 className="text-lg sm:text-xl font-semibold text-white">
+                    {item.title}
+                  </h2>
+                  <p className="text-gray-300 text-sm sm:text-base">
+                    {item.subtitle}
+                  </p>
+                </div>
+              </div>
+            </a>
+          ) : (
+            <div
+              key={index}
+              className="bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.02] transition"
+            >
+              <div className="flex items-center gap-3">
+                {item.icon}
+                <div>
+                  <h2 className="text-lg sm:text-xl font-semibold text-white">
+                    {item.title}
+                  </h2>
+                  <p className="text-gray-300 text-sm sm:text-base">
+                    {item.subtitle}
+                  </p>
+                </div>
+              </div>
             </div>
-          </div>
-        </a>
-
-        {/* CODEFORCES */}
-        <a
-          href="https://codeforces.com/profile/Aviraj29"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
-        >
-          <div className="flex items-center gap-3">
-            <SiCodeforces className="text-blue-300 text-xl sm:text-2xl" />
-            <div>
-              <h2 className="text-lg sm:text-xl font-semibold text-white">Pupil on Codeforces</h2>
-              <p className="text-gray-300 text-sm sm:text-base">
-                Actively improving competitive programming skills.
-              </p>
-            </div>
-          </div>
-        </a>
-
-        {/* CODECHEF */}
-        <a
-          href="https://www.codechef.com/users/YOUR_CC_USERNAME"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block bg-white/10 backdrop-blur-lg p-4 sm:p-5 rounded-lg border border-blue-500/30 hover:scale-[1.03] transition"
-        >
-          <div className="flex items-center gap-3">
-            <SiCodechef className="text-[#b5895a] text-xl sm:text-2xl" />
-            <div>
-              <h2 className="text-lg sm:text-xl font-semibold text-white">3★ Coder on CodeChef</h2>
-              <p className="text-gray-300 text-sm sm:text-base">
-                Good consistency and problem-solving performance.
-              </p>
-            </div>
-          </div>
-        </a>
-
+          )
+        )}
       </div>
 
       {/* Glow Animation */}
